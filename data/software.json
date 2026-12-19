@@ -27,7 +27,7 @@
       ],
       "abstract": "First released. Full Changelog: https://github.com/joaocarlos/yolo26-track-edge-benchmark/commits/v0.1.0",
       "isOpenAccess": true,
-      "lastUpdated": "2026-12-01T18:17:09.002Z"
+      "lastUpdated": "2026-12-19T18:41:56.095Z"
     },
     {
       "openalexId": "W7138939508",
@@ -72,9 +72,9 @@
       ],
       "abstract": "VERUS (Vulnerability Evaluation for Resilient Urban Systems) is a Python library for extracting points of interest from OpenStreetMap, clustering them based on spatial proximity and time-based vulnerability indices, and analyzing urban vulnerability patterns.",
       "isOpenAccess": true,
-      "lastUpdated": "2026-12-01T18:17:09.002Z"
+      "lastUpdated": "2026-12-19T18:41:56.095Z"
     }
   ],
-  "lastFetched": "2026-12-01T18:17:09.003Z",
+  "lastFetched": "2026-12-19T18:41:56.095Z",
   "totalCount": 2
 }
